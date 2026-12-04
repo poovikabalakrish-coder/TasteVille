@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>TasteVille - Feedback</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1 class="logo">🍴 TasteVille</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+    <div class="page-title">
+        <h2>Your Feedback Matters! 💌</h2>
+        <p>Tell us how we did. We are always ready to listen!</p>
+    </div>
+    <div class="feedback-layout">
+        <div class="feedback-picture">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700" alt="Friends enjoying food">
+            <h3>Good food is meant to be shared!</h3>
+            <p>Thank you for spending your time with TasteVille.</p>
+            <img class="feedback-small" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=500" alt="Fresh ingredients">
+        </div>
+    <div class="form-box">
+            <h2>Customer Feedback Form</h2>
+            <form id="feedbackForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <label for="email">Email:</label>
+                <input type="text" id="email" placeholder="Enter your email">
+                <label for="rating">Rate our restaurant:</label>
+                <select id="rating">
+                    <option value="">-- Select rating --</option>
+                    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ Very Good</option>
+                    <option value="3">⭐⭐⭐ Good</option>
+                    <option value="2">⭐⭐ Needs Improvement</option>
+                    <option value="1">⭐ Poor</option>
+                </select>
+                <label for="message">Your Comments:</label>
+                <textarea id="message" rows="5" placeholder="Write your feedback here..."></textarea>
+                <p id="error" class="error"></p>
+                <button type="submit" class="button">Submit Feedback 💗</button>
+            </form>
+        </div>
+    </div>
+    <div class="submitted-area">
+        <h2>What our customers say 💬</h2>
+        <div id="feedbackList">
+            <p id="noFeedback">No feedback submitted yet. Be the first!</p>
+        </div>
+    </div>
+    <footer><p>© 2026 TasteVille | Thank you for your feedback ❤️</p></footer>
+</body>
+</html>
