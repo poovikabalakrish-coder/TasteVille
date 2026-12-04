@@ -22,7 +22,7 @@ if(form){
             return;
         }
         if(message.length < 5){
-            error.innerHTML = "Please write at least 5 characters in your feedback.";
+            error.innerHTML = "Please write at least 5 characters in your feedback. We are all earss to hear";
             return;
         }
         error.innerHTML = "";
